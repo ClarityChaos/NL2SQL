@@ -1,0 +1,1 @@
+download distil-qwen3-4b-text2sql-gguf-4bit.gguf in this folder for using this project.
