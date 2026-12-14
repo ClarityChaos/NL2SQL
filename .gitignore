@@ -12,6 +12,7 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
+
 # Environment variables / Secrets
 .env
 .env.*
@@ -36,5 +37,6 @@ logs/
 .DS_Store
 Thumbs.db
 
-# AI Models
+
+#AI
 models/*.gguf
