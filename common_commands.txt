@@ -1,0 +1,1 @@
+llama-server -m models/model.gguf -c 8192 --host 127.0.0.1 --port 8080
